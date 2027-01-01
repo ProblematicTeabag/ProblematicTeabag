@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi, I’m Paban Roy 👋
+
+**CSE undergraduate at United International University, Bangladesh**
+
+I’m building my programming foundations, one problem at a time.
+
+- 🌱 **Learning:** coding fundamentals and problem solving
+- 💡 **Interested in:** AI, technology and productivity
+- 🎯 **Goal:** to become an independent problem solver
+
+> *Understand first, then code.*
 
 <!--
 **ProblematicTeabag/ProblematicTeabag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
