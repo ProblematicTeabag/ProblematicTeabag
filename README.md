@@ -1,11 +1,10 @@
-# Hi, I’m Paban Roy 👋
+# Hi, I’m Roy 👋
 
-**CSE undergraduate at United International University, Bangladesh**
+**Currently doing my undergrad in Computer Science and Engineering at United International University, Bangladesh**
 
-I’m building my programming foundations, one problem at a time.
 
 - 🌱 **Learning:** coding fundamentals and problem solving
-- 💡 **Interested in:** AI, technology and productivity
+- 💡 **Interested in:** Game-Development, AI, Technology
 - 🎯 **Goal:** to become an independent problem solver
 
 <!--
